@@ -1,4 +1,4 @@
-**C:\Users\Ravikanth>zookeeper-shell localhost:2181**
+**C:\Users\Ravikanth>zookeeper-shell localhost:2181** <br>
 Connecting to localhost:2181 <br>
 Welcome to ZooKeeper!<br>
 JLine support is disabled<br>
